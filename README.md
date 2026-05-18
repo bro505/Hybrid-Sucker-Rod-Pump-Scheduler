@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hybrid Pump Scheduler
 
 An intelligent system for scheduling pump operations based on weather forecasts and astronomical data using machine learning.
